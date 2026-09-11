@@ -1,16 +1,21 @@
-## Hi there 👋
+# apenas mais um dev.
 
-<!--
-**lucasugarcia/lucasugarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Eu gosto de entender as coisas.** E software é só uma parte disso.
 
-Here are some ideas to get you started:
+Sem roteiro fixo. Sem um grande plano. Só curiosidade!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### stack
+
+`C#` `.NET` `SQL`
+`JavaScript` `Python` `HTML` `CSS`
+
+---
+
+> *É um novo mundo de aventuras,<br />
+>  O perigo é bem maior.<br />
+> É uma nova jornada, com novas emoções.* <br />
+**- Pokémon Johto, abertura**
+
+**Ainda aprendendo.**
