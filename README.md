@@ -13,9 +13,4 @@ Sem roteiro fixo. Sem um grande plano. Só curiosidade!
 
 ---
 
-> *É um novo mundo de aventuras,<br />
->  O perigo é bem maior.<br />
-> É uma nova jornada, com novas emoções.* <br />
-**- Pokémon Johto, abertura**
-
 **Ainda aprendendo.**
